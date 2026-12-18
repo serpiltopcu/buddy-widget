@@ -1,1 +1,99 @@
-
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2eaff">
+<meta name="description" content="BuddyWidget ile evcil hayvanını büyüt, arkadaşlarınla aynı küçük dünyayı paylaş.">
+<title>BuddyWidget — Küçük dostun hep yanında</title>
+<style>
+:root{--ink:#292044;--muted:#716987;--purple:#8060d8;--deep:#5636a7;--lav:#eee6ff;--mint:#e2f4e9;--pink:#ffe3e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fcfaff;color:var(--ink);font-family:ui-rounded,"Nunito","Trebuchet MS",system-ui,sans-serif;line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#fcfaffdc;backdrop-filter:blur(14px);border-bottom:1px solid #eee8f8}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.4rem;font-weight:950;letter-spacing:-.7px;white-space:nowrap}.paw{color:var(--deep);font-size:1.5rem;margin-right:7px}.links{display:flex;gap:27px;color:var(--muted);font-weight:750}.links a:hover{color:var(--deep)}.nav-right{display:flex;align-items:center;gap:12px}.lang{border:1px solid #e4daf8;background:white;color:var(--deep);border-radius:99px;padding:9px 13px;font:inherit;font-size:.88rem;font-weight:850;cursor:pointer}.pill,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:99px;padding:12px 22px;font-weight:850}.pill,.btn.primary{background:var(--purple);color:white;box-shadow:0 8px 22px #8060d833}.btn.secondary{background:white;color:var(--deep);border:1px solid #e4daf8}
+.hero{padding:76px 0 88px;background:radial-gradient(circle at 8% 20%,#fff 0 5%,transparent 18%),linear-gradient(130deg,#eee5ff,#f9f0ff 55%,#e8f5ff);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.eyebrow{display:inline-block;background:#ffffffc9;color:var(--deep);border:1px solid #8060d822;border-radius:99px;padding:7px 14px;font-size:.9rem;font-weight:850}h1{font-size:clamp(2.8rem,5.5vw,4.7rem);line-height:1.04;letter-spacing:-2.5px;margin:22px 0 18px}h1 span{color:var(--purple)}.lead{font-size:1.17rem;color:var(--muted);max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.art{min-height:400px;border:8px solid #ffffffc9;border-radius:42px;box-shadow:0 20px 55px #49317d20;background:linear-gradient(#d9cafa 0 45%,#b9dd9c 45%);position:relative;display:flex;align-items:end;justify-content:center;padding:28px;overflow:hidden}.sun{position:absolute;right:55px;top:40px;width:65px;height:65px;background:#ffe69d;border-radius:50%}.cloud{position:absolute;left:40px;top:80px;font-size:3.5rem}.house{position:absolute;right:25px;bottom:115px;font-size:5rem}.egg{z-index:1;width:125px;height:155px;border:5px solid #9872df;border-radius:52% 52% 46% 46%;background:linear-gradient(145deg,#fff8dc,#d7c2ff);display:grid;place-items:center;font-size:3.2rem;margin-bottom:8px;box-shadow:0 10px 0 #60439b22}.pets{position:absolute;bottom:28px;display:flex;gap:8px;z-index:2}.pet{width:78px;height:78px;border:3px solid white;border-radius:44% 44% 38% 38%;display:grid;place-items:center;font-size:3rem;background:#fff0d9;box-shadow:0 7px 0 #59437520}.pet:nth-child(2){background:#fbe6e9;transform:translateY(-8px)}.pet:nth-child(3){background:#e4f3d9}.pet:nth-child(4){background:#fff0d6;transform:translateY(-5px)}
+section{padding:78px 0}.heading{text-align:center;max-width:680px;margin:0 auto 38px}.heading h2,.together h2,.panel h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-1px;margin:0 0 12px}.heading p,.together p{color:var(--muted);font-size:1.05rem}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #eee8f8;border-radius:26px;padding:25px;box-shadow:0 10px 30px #49317d0d}.ico{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem;background:var(--lav);margin-bottom:15px}.card:nth-child(2n) .ico{background:var(--mint)}.card:nth-child(3n) .ico{background:var(--pink)}.card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted)}
+.together{background:linear-gradient(120deg,#eee7ff,#fcecf2)}.together-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:center}.friends{min-height:270px;border-radius:35px;background:#ffffffa8;border:1px solid white;display:grid;place-items:center;font-size:5rem;box-shadow:0 18px 50px #49317d16}.checks{padding:0;list-style:none;font-weight:750}.checks li{margin:10px 0}.checks li:before{content:"✓";color:#45a77e;margin-right:10px}
+.cta{text-align:center}.panel{padding:52px 24px;border-radius:36px;background:linear-gradient(125deg,#7654ca,#9a7ce5);color:white;box-shadow:0 20px 50px #6448a933}.panel p{color:#ffffffdf;max-width:560px;margin:0 auto 24px}.panel .btn{background:white;color:var(--deep)}
+footer{padding:26px 0 36px;color:var(--muted);font-size:.9rem}.foot{border-top:1px solid #eee8f8;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none}.hero-grid,.together-grid{grid-template-columns:1fr}.hero{padding:55px 0}.art{min-height:340px}.cards{grid-template-columns:1fr}section{padding:60px 0}.friends{min-height:210px}}
+@media(max-width:440px){.wrap{width:calc(100% - 28px)}.brand{font-size:1.15rem}.pill{padding:10px 14px;font-size:.85rem}.nav{gap:8px}.nav-right{gap:7px}.lang{padding:8px 10px}.pet{width:65px;height:65px;font-size:2.5rem}.egg{width:105px;height:135px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="paw">🐾</span>BuddyWidget</a>
+<nav class="links"><a href="#features" data-i18n="navFeatures">Özellikler</a><a href="#together" data-i18n="navTogether">Birlikte büyütün</a><a href="#start" data-i18n="navStart">Başla</a></nav>
+<div class="nav-right"><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="pill" href="#features" data-i18n="discover">Keşfet ✨</a></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow" data-i18n="eyebrow">🐾 Minik dostun, ortak dünyanız</span><h1 data-i18n="heroTitle">Küçük dostun<br><span>hep yanında.</span></h1><p class="lead" data-i18n="heroText">Bir yumurtadan başlayan tatlı bir macera! Evcil hayvanını büyüt, onunla ilgilen ve en güzel anlarını sevdiklerinle paylaş.</p><div class="actions"><a class="btn primary" href="#features" data-i18n="heroButton">BuddyWidget'ı keşfet</a><a class="btn secondary" href="#together" data-i18n="howItWorks">Nasıl çalışır?</a></div></div>
+<div class="art" aria-label="Cute virtual pets"><span class="sun"></span><span class="cloud">☁️</span><span class="house">🏡</span><div class="egg">🐾</div><div class="pets"><span class="pet">🐹</span><span class="pet">🐰</span><span class="pet">🐸</span><span class="pet">🐱</span></div></div>
+</div></section>
+<section id="features"><div class="wrap"><div class="heading"><h2 data-i18n="featuresTitle">Birlikte daha eğlenceli 💜</h2><p data-i18n="featuresIntro">BuddyWidget, küçük bakım anlarını ve arkadaşlığınızı günün her yerine taşır.</p></div><div class="cards">
+<article class="card"><div class="ico">🥚</div><h3 data-i18n="f1Title">Yumurtadan minik bir dosta</h3><p data-i18n="f1Text">Gizemli yumurtanı çatlat ve yeni dostunla tanış. Her yeni başlangıç küçük bir sürpriz!</p></article>
+<article class="card"><div class="ico">🏡</div><h3 data-i18n="f2Title">Ortak evinizde birlikte</h3><p data-i18n="f2Text">Arkadaşlarını davet et. Aynı evi paylaşın, evcil hayvanınızla ilgilenin ve anılar biriktirin.</p></article>
+<article class="card"><div class="ico">📱</div><h3 data-i18n="f3Title">Widget'ında hep yanında</h3><p data-i18n="f3Text">Sevimli dostunu Ana Ekranında ve desteklenen kilit ekranı widget'larında gör.</p></article>
+<article class="card"><div class="ico">🍓</div><h3 data-i18n="f4Title">Bakım zamanı</h3><p data-i18n="f4Text">Besle, yıka, giydir ve onunla ilgilen. Her küçük dokunuş dostluğunuzu güçlendirsin.</p></article>
+<article class="card"><div class="ico">💌</div><h3 data-i18n="f5Title">Özledim de, ruh halini paylaş</h3><p data-i18n="f5Text">Arkadaşlarına küçük mesajlar gönder, gününü ve nasıl hissettiğini paylaş.</p></article>
+<article class="card"><div class="ico">🎁</div><h3 data-i18n="f6Title">Her gün yeni bir sürpriz</h3><p data-i18n="f6Text">Günlük ödülleri topla, görevleri tamamla ve küçük dünyanı güzelleştir.</p></article>
+</div></div></section>
+<section class="together" id="together"><div class="wrap together-grid"><div class="friends" aria-hidden="true">🐧 💗 🐱</div><div><span class="eyebrow" data-i18n="togetherEyebrow">✨ Küçük anlar, büyük bağlar</span><h2 data-i18n="togetherTitle">Uzak olsanız da aynı küçük dünyadasınız.</h2><p data-i18n="togetherText">BuddyWidget yalnızca bir sanal evcil hayvan değil; arkadaşlarınla paylaşabileceğin, birlikte büyütebileceğin neşeli bir alan.</p><ul class="checks"><li data-i18n="check1">Ortak ev ve paylaşılan evcil hayvan deneyimi</li><li data-i18n="check2">Günlük aktiviteler ve ruh hali paylaşımları</li><li data-i18n="check3">Ana Ekran ve kilit ekranı widget'ları</li></ul></div></div></section>
+<section class="cta" id="start"><div class="wrap panel"><h2 data-i18n="ctaTitle">Minik dünyanı kurmaya hazır mısın?</h2><p data-i18n="ctaText">Yumurtanı keşfet, dostunu büyüt ve en güzel anları birlikte yaşa.</p><a class="btn" href="#features" data-i18n="ctaButton">BuddyWidget dünyasını keşfet 🐾</a></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#"><span class="paw">🐾</span>BuddyWidget</a><span>© 2026 BuddyWidget. <span data-i18n="footer">Sevgiyle tasarlandı. 💜</span> · <a href="https://serpiltopcu.github.io/buddy-widget/privacy" target="_blank" rel="noopener noreferrer" data-i18n="privacy">Gizlilik Politikası</a></span></div></footer>
+<script>
+const translations = {
+tr: {
+navFeatures:"Özellikler",navTogether:"Birlikte büyütün",navStart:"Başla",discover:"Keşfet ✨",
+eyebrow:"🐾 Minik dostun, ortak dünyanız",heroTitle:"Küçük dostun<br><span>hep yanında.</span>",
+heroText:"Bir yumurtadan başlayan tatlı bir macera! Evcil hayvanını büyüt, onunla ilgilen ve en güzel anlarını sevdiklerinle paylaş.",
+heroButton:"BuddyWidget'ı keşfet",howItWorks:"Nasıl çalışır?",featuresTitle:"Birlikte daha eğlenceli 💜",
+featuresIntro:"BuddyWidget, küçük bakım anlarını ve arkadaşlığınızı günün her yerine taşır.",
+f1Title:"Yumurtadan minik bir dosta",f1Text:"Gizemli yumurtanı çatlat ve yeni dostunla tanış. Her yeni başlangıç küçük bir sürpriz!",
+f2Title:"Ortak evinizde birlikte",f2Text:"Arkadaşlarını davet et. Aynı evi paylaşın, evcil hayvanınızla ilgilenin ve anılar biriktirin.",
+f3Title:"Widget'ında hep yanında",f3Text:"Sevimli dostunu Ana Ekranında ve desteklenen kilit ekranı widget'larında gör.",
+f4Title:"Bakım zamanı",f4Text:"Besle, yıka, giydir ve onunla ilgilen. Her küçük dokunuş dostluğunuzu güçlendirsin.",
+f5Title:"Özledim de, ruh halini paylaş",f5Text:"Arkadaşlarına küçük mesajlar gönder, gününü ve nasıl hissettiğini paylaş.",
+f6Title:"Her gün yeni bir sürpriz",f6Text:"Günlük ödülleri topla, görevleri tamamla ve küçük dünyanı güzelleştir.",
+togetherEyebrow:"✨ Küçük anlar, büyük bağlar",togetherTitle:"Uzak olsanız da aynı küçük dünyadasınız.",
+togetherText:"BuddyWidget yalnızca bir sanal evcil hayvan değil; arkadaşlarınla paylaşabileceğin, birlikte büyütebileceğin neşeli bir alan.",
+check1:"Ortak ev ve paylaşılan evcil hayvan deneyimi",check2:"Günlük aktiviteler ve ruh hali paylaşımları",check3:"Ana Ekran ve kilit ekranı widget'ları",
+ctaTitle:"Minik dünyanı kurmaya hazır mısın?",ctaText:"Yumurtanı keşfet, dostunu büyüt ve en güzel anları birlikte yaşa.",
+ctaButton:"BuddyWidget dünyasını keşfet 🐾",footer:"Sevgiyle tasarlandı. 💜",privacy:"Gizlilik Politikası"
+},
+en: {
+navFeatures:"Features",navTogether:"Grow together",navStart:"Get started",discover:"Explore ✨",
+eyebrow:"🐾 Your little friend, your shared world",heroTitle:"Your little friend<br><span>always by your side.</span>",
+heroText:"A sweet adventure that begins with an egg! Hatch your pet, take care of it, and share your happiest moments with the people you love.",
+heroButton:"Explore BuddyWidget",howItWorks:"How it works",featuresTitle:"Everything is better together 💜",
+featuresIntro:"BuddyWidget brings little moments of pet care and friendship into your everyday life.",
+f1Title:"A little friend from an egg",f1Text:"Hatch your mystery egg and meet your new buddy. Every new beginning brings a little surprise!",
+f2Title:"Together in your shared home",f2Text:"Invite your friends, share a home, care for your pet together, and make lovely memories.",
+f3Title:"Your buddy on your widgets",f3Text:"Keep your adorable pet close on your Home Screen and supported Lock Screen widgets.",
+f4Title:"Time for a little care",f4Text:"Feed, bathe, dress up, and care for your pet. Every little touch makes your bond stronger.",
+f5Title:"Send an 'I miss you' and share your mood",f5Text:"Send little messages to your friends and let them know how your day is going and how you feel.",
+f6Title:"A new little surprise every day",f6Text:"Collect daily rewards, complete tasks, and make your little world even more special.",
+togetherEyebrow:"✨ Little moments, meaningful connections",togetherTitle:"Even miles apart, you share one little world.",
+togetherText:"BuddyWidget is more than a virtual pet. It's a cheerful little space to share with friends and grow together.",
+check1:"A shared home and a pet you care for together",check2:"Daily activities and mood sharing",check3:"Home Screen and Lock Screen widgets",
+ctaTitle:"Ready to create your little world?",ctaText:"Hatch your egg, raise your buddy, and enjoy the sweetest moments together.",
+ctaButton:"Explore the BuddyWidget world 🐾",footer:"Made with love. 💜",privacy:"Privacy Policy"
+}
+};
+let currentLang = "tr";
+const toggle = document.getElementById("langToggle");
+function setLanguage(lang) {
+ currentLang = lang;
+ document.documentElement.lang = lang;
+ document.querySelectorAll("[data-i18n]").forEach(el => {
+   const key = el.dataset.i18n;
+   if (translations[lang][key]) el.innerHTML = translations[lang][key];
+ });
+ toggle.textContent = lang === "tr" ? "EN" : "TR";
+ toggle.setAttribute("aria-label", lang === "tr" ? "Switch to English" : "Türkçeye geç");
+ document.title = lang === "tr" ? "BuddyWidget — Küçük dostun hep yanında" : "BuddyWidget — Your little friend, always by your side";
+}
+toggle.addEventListener("click", () => setLanguage(currentLang === "tr" ? "en" : "tr"));
+setLanguage("tr");
+</script>
+</body></html>
