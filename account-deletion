@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>BuddyWidget – Account Deletion</title>
+  <style>
+    :root { color-scheme: light; --ink:#202936; --muted:#5e6b78; --line:#e7ebef; --accent:#527b72; --bg:#f6f8f7; }
+    * { box-sizing: border-box; }
+    body { margin:0; padding:40px 18px; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { max-width:760px; margin:0 auto; padding:38px; background:#fff; border:1px solid var(--line); border-radius:18px; }
+    h1 { margin:0 0 8px; font-size:30px; line-height:1.2; letter-spacing:-.5px; }
+    h2 { margin:30px 0 8px; font-size:19px; }
+    p, li { color:var(--muted); }
+    .intro { font-size:17px; }
+    .notice { margin:22px 0; padding:16px 18px; background:#f1f6f4; border-radius:12px; color:var(--ink); }
+    ol { padding-left:22px; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    footer { margin-top:34px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+    @media (max-width:560px) { body { padding:16px 10px; } main { padding:24px 19px; } h1 { font-size:26px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>BuddyWidget Account Deletion</h1>
+  <p class="intro">You can request deletion of your BuddyWidget account and the personal data associated with it by following the steps below.</p>
+
+  <h2>How to request account deletion</h2>
+  <ol>
+    <li>Open BuddyWidget and sign in to the account you want to delete.</li>
+    <li>Open <strong>Settings</strong>.</li>
+    <li>Select <strong>Account &amp; data</strong>.</li>
+    <li>Tap <strong>Delete my account</strong> and follow the confirmation steps.</li>
+  </ol>
+
+  <div class="notice">
+    If you cannot access the app, email <strong>[ADD BUDDYWIDGET SUPPORT EMAIL]</strong> from the email address associated with your account. Use the subject line <strong>BuddyWidget account deletion request</strong> and include your BuddyWidget account email.
+  </div>
+
+  <h2>What happens when your account is deleted?</h2>
+  <p>After your deletion request is confirmed, BuddyWidget will delete or permanently de-identify the account information associated with your account, including:</p>
+  <ul>
+    <li>Your account profile and sign-in details stored by BuddyWidget.</li>
+    <li>Your pet profile, progress, inventory and related gameplay data associated with your account.</li>
+    <li>Your membership and personal data associated with shared homes you participate in.</li>
+  </ul>
+  <p>Deleting your account may also remove your access to your pet, progress, virtual items and shared-home features. This action cannot be undone.</p>
+
+  <h2>Data that may be retained</h2>
+  <p>Some limited information may need to be retained where required by law, to resolve disputes, enforce our agreements, or protect the security of BuddyWidget and its users. Any such information will be retained only for the period required for that purpose and then deleted or de-identified.</p>
+  <p><strong>Before publishing:</strong> Replace this paragraph with the exact data categories and retention periods that apply to your implementation. Do not publish an estimated period unless it is confirmed by your backend and legal requirements.</p>
+
+  <h2>Shared homes</h2>
+  <p>If you are part of a shared home, deleting your account will remove your account and its associated personal data from BuddyWidget. Other members may continue using the shared-home features where supported by the app. Personal information belonging to other members is not deleted by your request.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about account deletion or personal data, contact: <strong>[ADD BUDDYWIDGET SUPPORT EMAIL]</strong>.</p>
+
+  <footer>
+    <p>BuddyWidget · Account deletion information</p>
+    <p>Last updated: December 2, 2026</p>
+  </footer>
+</main>
+</body>
+</html>
