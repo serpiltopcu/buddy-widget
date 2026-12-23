@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f2eaff">
+<meta name="apple-itunes-app" content="app-id=6841007490">
+<meta property="og:title" content="BuddyWidget — Küçük dostun hep yanında">
+<meta property="og:description" content="BuddyWidget ile evcil hayvanını büyüt, arkadaşlarınla aynı küçük dünyayı paylaş.">
+<meta property="og:type" content="website">
 <meta name="description" content="BuddyWidget ile evcil hayvanını büyüt, arkadaşlarınla aynı küçük dünyayı paylaş.">
 <title>BuddyWidget — Küçük dostun hep yanında</title>
 <style>
@@ -14,6 +18,7 @@ section{padding:78px 0}.heading{text-align:center;max-width:680px;margin:0 auto 
 .together{background:linear-gradient(120deg,#eee7ff,#fcecf2)}.together-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:center}.friends{min-height:270px;border-radius:35px;background:#ffffffa8;border:1px solid white;display:grid;place-items:center;font-size:5rem;box-shadow:0 18px 50px #49317d16}.checks{padding:0;list-style:none;font-weight:750}.checks li{margin:10px 0}.checks li:before{content:"✓";color:#45a77e;margin-right:10px}
 .cta{text-align:center}.panel{padding:52px 24px;border-radius:36px;background:linear-gradient(125deg,#7654ca,#9a7ce5);color:white;box-shadow:0 20px 50px #6448a933}.panel p{color:#ffffffdf;max-width:560px;margin:0 auto 24px}.panel .btn{background:white;color:var(--deep)}
 footer{padding:26px 0 36px;color:var(--muted);font-size:.9rem}.foot{border-top:1px solid #eee8f8;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.stores.center{justify-content:center}.store{display:inline-flex;align-items:center;gap:10px;background:#1d1530;color:white;border-radius:16px;padding:10px 18px 10px 14px;min-width:172px;box-shadow:0 8px 22px #1d153033;transition:transform .15s}a.store:hover{transform:translateY(-2px)}.store svg{width:26px;height:26px;flex:none}.store span{display:flex;flex-direction:column;line-height:1.15}.store small{font-size:.72rem;opacity:.85;font-weight:700}.store b{font-size:1.08rem;font-weight:900}.store.soon{background:#ffffffb8;color:var(--muted);border:1px dashed #cfc3ea;box-shadow:none;cursor:default}.panel .store{background:white;color:var(--deep)}.panel .store.soon{background:#ffffff26;color:white;border-color:#ffffff80}
 @media(max-width:800px){.links{display:none}.hero-grid,.together-grid{grid-template-columns:1fr}.hero{padding:55px 0}.art{min-height:340px}.cards{grid-template-columns:1fr}section{padding:60px 0}.friends{min-height:210px}}
 @media(max-width:440px){.wrap{width:calc(100% - 28px)}.brand{font-size:1.15rem}.pill{padding:10px 14px;font-size:.85rem}.nav{gap:8px}.nav-right{gap:7px}.lang{padding:8px 10px}.pet{width:65px;height:65px;font-size:2.5rem}.egg{width:105px;height:135px}}
 </style>
@@ -22,11 +27,11 @@ footer{padding:26px 0 36px;color:var(--muted);font-size:.9rem}.foot{border-top:1
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="paw">🐾</span>BuddyWidget</a>
 <nav class="links"><a href="#features" data-i18n="navFeatures">Özellikler</a><a href="#together" data-i18n="navTogether">Birlikte büyütün</a><a href="#start" data-i18n="navStart">Başla</a></nav>
-<div class="nav-right"><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="pill" href="#features" data-i18n="discover">Keşfet ✨</a></div>
+<div class="nav-right"><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="pill" href="https://apps.apple.com/app/buddy-widget-little-friend/id6841007490" target="_blank" rel="noopener" data-i18n="download">İndir ✨</a></div>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
-<div><span class="eyebrow" data-i18n="eyebrow">🐾 Minik dostun, ortak dünyanız</span><h1 data-i18n="heroTitle">Küçük dostun<br><span>hep yanında.</span></h1><p class="lead" data-i18n="heroText">Bir yumurtadan başlayan tatlı bir macera! Evcil hayvanını büyüt, onunla ilgilen ve en güzel anlarını sevdiklerinle paylaş.</p><div class="actions"><a class="btn primary" href="#features" data-i18n="heroButton">BuddyWidget'ı keşfet</a><a class="btn secondary" href="#together" data-i18n="howItWorks">Nasıl çalışır?</a></div></div>
+<div><span class="eyebrow" data-i18n="eyebrow">🐾 Minik dostun, ortak dünyanız</span><h1 data-i18n="heroTitle">Küçük dostun<br><span>hep yanında.</span></h1><p class="lead" data-i18n="heroText">Bir yumurtadan başlayan tatlı bir macera! Evcil hayvanını büyüt, onunla ilgilen ve en güzel anlarını sevdiklerinle paylaş.</p><div class="actions"><a class="btn primary" href="#features" data-i18n="heroButton">BuddyWidget'ı keşfet</a><a class="btn secondary" href="#together" data-i18n="howItWorks">Nasıl çalışır?</a></div><div class="stores"><a class="store" href="https://apps.apple.com/app/buddy-widget-little-friend/id6841007490" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.08 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small data-i18n="appStoreSmall">App Store'dan</small><b data-i18n="appStoreBig">İndir</b></span></a><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.4-9.8L4.6 2.2zm10.6 11 2.6 2.7-11.1 6.3 8.5-9zm4.3-4.5 2.6 1.5c.8.5.8 1.3 0 1.7l-2.6 1.5-2.9-2.4 2.9-2.3zM6.7 1.8l11.1 6.3-2.6 2.7-8.5-9z"/></svg><span><small>Google Play</small><b data-i18n="playSoon">Yakında</b></span></span></div></div>
 <div class="art" aria-label="Cute virtual pets"><span class="sun"></span><span class="cloud">☁️</span><span class="house">🏡</span><div class="egg">🐾</div><div class="pets"><span class="pet">🐹</span><span class="pet">🐰</span><span class="pet">🐸</span><span class="pet">🐱</span></div></div>
 </div></section>
 <section id="features"><div class="wrap"><div class="heading"><h2 data-i18n="featuresTitle">Birlikte daha eğlenceli 💜</h2><p data-i18n="featuresIntro">BuddyWidget, küçük bakım anlarını ve arkadaşlığınızı günün her yerine taşır.</p></div><div class="cards">
@@ -38,13 +43,13 @@ footer{padding:26px 0 36px;color:var(--muted);font-size:.9rem}.foot{border-top:1
 <article class="card"><div class="ico">🎁</div><h3 data-i18n="f6Title">Her gün yeni bir sürpriz</h3><p data-i18n="f6Text">Günlük ödülleri topla, görevleri tamamla ve küçük dünyanı güzelleştir.</p></article>
 </div></div></section>
 <section class="together" id="together"><div class="wrap together-grid"><div class="friends" aria-hidden="true">🐧 💗 🐱</div><div><span class="eyebrow" data-i18n="togetherEyebrow">✨ Küçük anlar, büyük bağlar</span><h2 data-i18n="togetherTitle">Uzak olsanız da aynı küçük dünyadasınız.</h2><p data-i18n="togetherText">BuddyWidget yalnızca bir sanal evcil hayvan değil; arkadaşlarınla paylaşabileceğin, birlikte büyütebileceğin neşeli bir alan.</p><ul class="checks"><li data-i18n="check1">Ortak ev ve paylaşılan evcil hayvan deneyimi</li><li data-i18n="check2">Günlük aktiviteler ve ruh hali paylaşımları</li><li data-i18n="check3">Ana Ekran ve kilit ekranı widget'ları</li></ul></div></div></section>
-<section class="cta" id="start"><div class="wrap panel"><h2 data-i18n="ctaTitle">Minik dünyanı kurmaya hazır mısın?</h2><p data-i18n="ctaText">Yumurtanı keşfet, dostunu büyüt ve en güzel anları birlikte yaşa.</p><a class="btn" href="#features" data-i18n="ctaButton">BuddyWidget dünyasını keşfet 🐾</a></div></section>
+<section class="cta" id="start"><div class="wrap panel"><h2 data-i18n="ctaTitle">Minik dünyanı kurmaya hazır mısın?</h2><p data-i18n="ctaText">Yumurtanı keşfet, dostunu büyüt ve en güzel anları birlikte yaşa.</p><div class="stores center"><a class="store" href="https://apps.apple.com/app/buddy-widget-little-friend/id6841007490" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.08 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small data-i18n="appStoreSmall">App Store'dan</small><b data-i18n="appStoreBig">İndir</b></span></a><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.4-9.8L4.6 2.2zm10.6 11 2.6 2.7-11.1 6.3 8.5-9zm4.3-4.5 2.6 1.5c.8.5.8 1.3 0 1.7l-2.6 1.5-2.9-2.4 2.9-2.3zM6.7 1.8l11.1 6.3-2.6 2.7-8.5-9z"/></svg><span><small>Google Play</small><b data-i18n="playSoon">Yakında</b></span></span></div></div></section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#"><span class="paw">🐾</span>BuddyWidget</a><span>© 2026 BuddyWidget. <span data-i18n="footer">Sevgiyle tasarlandı. 💜</span> · <a href="https://serpiltopcu.github.io/buddy-widget/privacy" target="_blank" rel="noopener noreferrer" data-i18n="privacy">Gizlilik Politikası</a></span></div></footer>
+<footer><div class="wrap foot"><a class="brand" href="#"><span class="paw">🐾</span>BuddyWidget</a><span>© 2026 BuddyWidget. <span data-i18n="footer">Sevgiyle tasarlandı. 💜</span> · <a href="privacy" data-i18n="privacy">Gizlilik Politikası</a></span></div></footer>
 <script>
 const translations = {
 tr: {
-navFeatures:"Özellikler",navTogether:"Birlikte büyütün",navStart:"Başla",discover:"Keşfet ✨",
+navFeatures:"Özellikler",navTogether:"Birlikte büyütün",navStart:"Başla",discover:"Keşfet ✨",download:"İndir ✨",appStoreSmall:"App Store'dan",appStoreBig:"İndir",playSoon:"Yakında",
 eyebrow:"🐾 Minik dostun, ortak dünyanız",heroTitle:"Küçük dostun<br><span>hep yanında.</span>",
 heroText:"Bir yumurtadan başlayan tatlı bir macera! Evcil hayvanını büyüt, onunla ilgilen ve en güzel anlarını sevdiklerinle paylaş.",
 heroButton:"BuddyWidget'ı keşfet",howItWorks:"Nasıl çalışır?",featuresTitle:"Birlikte daha eğlenceli 💜",
@@ -62,7 +67,7 @@ ctaTitle:"Minik dünyanı kurmaya hazır mısın?",ctaText:"Yumurtanı keşfet, 
 ctaButton:"BuddyWidget dünyasını keşfet 🐾",footer:"Sevgiyle tasarlandı. 💜",privacy:"Gizlilik Politikası"
 },
 en: {
-navFeatures:"Features",navTogether:"Grow together",navStart:"Get started",discover:"Explore ✨",
+navFeatures:"Features",navTogether:"Grow together",navStart:"Get started",discover:"Explore ✨",download:"Download ✨",appStoreSmall:"Download on the",appStoreBig:"App Store",playSoon:"Coming soon",
 eyebrow:"🐾 Your little friend, your shared world",heroTitle:"Your little friend<br><span>always by your side.</span>",
 heroText:"A sweet adventure that begins with an egg! Hatch your pet, take care of it, and share your happiest moments with the people you love.",
 heroButton:"Explore BuddyWidget",howItWorks:"How it works",featuresTitle:"Everything is better together 💜",
