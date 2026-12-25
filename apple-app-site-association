@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2DCDNSVD62.com.buddywidget.mobile"],
+        "components": [
+          { "/": "/f/*", "comment": "friend invite" },
+          { "/": "/j/*", "comment": "home / pet invite" }
+        ]
+      }
+    ]
+  }
+}
