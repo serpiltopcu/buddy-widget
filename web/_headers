@@ -1,5 +1,0 @@
-# Cloudflare Pages / Netlify only (GitHub Pages ignores this file): Apple expects JSON.
-/.well-known/apple-app-site-association
-  Content-Type: application/json
-/.well-known/assetlinks.json
-  Content-Type: application/json
